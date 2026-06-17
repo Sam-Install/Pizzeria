@@ -8,6 +8,8 @@ import Navbar from './Components/Navbar'
 import Footer from './Components/Footer'
 import Order from './Pages/Order'
 import CheckOut from './Pages/CheckOut'
+import Login from './Pages/Login'
+import Register from './Pages/Register'
 
 const App = () => {
   return (
@@ -24,6 +26,8 @@ const App = () => {
 <Route path='/contact' element={<Contact/>} />
 <Route path='/order' element={<Order/>} />
 <Route path='/checkout' element={<CheckOut/>} />
+<Route path='/login' element= {<Login/>}/>
+<Route path='/register' element={<Register/>} />
 
 </Routes>
 
