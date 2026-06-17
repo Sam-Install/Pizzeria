@@ -76,24 +76,7 @@ const Login = () => {
             </div>
 
             {/* Role toggle */}
-            <div className="flex gap-3 mb-6">
-              {[
-                { key: 'customer', label: 'Customer', Icon: TbUser },
-                { key: 'admin', label: 'Admin', Icon: TbShieldLock },
-              ].map(({ key, label, Icon }) => (
-                <button
-                  key={key}
-                  onClick={() => update('role', key)}
-                  className={`flex-1 flex items-center justify-center gap-2 py-3 rounded-xl text-sm font-semibold border-2 transition-all duration-200 ${
-                    form.role === key
-                      ? 'bg-[#C8394A] border-[#C8394A] text-white'
-                      : 'bg-white border-gray-200 text-gray-500 hover:border-[#C8394A]/40'
-                  }`}
-                >
-                  <Icon size={17} /> {label}
-                </button>
-              ))}
-            </div>
+            
 
             {/* Fields */}
             <div className="flex flex-col gap-4">
