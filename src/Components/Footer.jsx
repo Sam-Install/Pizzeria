@@ -1,5 +1,5 @@
 import React from 'react'
-import { Link } from 'react-router-dom'
+import { href, Link } from 'react-router-dom'
 import { MdLocalPizza, MdAccessTime, MdLocationOn } from 'react-icons/md'
 
 const NAV_LINKS = [
@@ -7,6 +7,7 @@ const NAV_LINKS = [
   { label: 'Menu', href: '/menu' },
   { label: 'About', href: '/about' },
   { label: 'Contact', href: '/contact' },
+  {label: 'Login', href: '/login'},
 ]
 
 const Footer = () => {
